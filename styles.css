@@ -1,0 +1,196 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #fdfbf7; 
+    color: #2c3531;
+    line-height: 1.8;
+}
+
+
+.blog-header {
+    text-align: center;
+    padding: 60px 20px 40px 20px;
+    background-color: #f7f4eb;
+    border-bottom: 1px solid #eae5d8;
+}
+
+.blog-title a {
+    font-family: "Georgia", serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: #111111;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.blog-subtitle {
+    color: #6e7773;
+    font-size: 16px;
+    font-style: italic;
+    margin: 10px 0 30px 0;
+}
+
+.blog-nav {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.blog-nav a {
+    text-decoration: none;
+    color: #555555;
+    font-size: 15px;
+    font-weight: 500;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.blog-nav a:hover, .blog-nav a.active {
+    color: #606c38; 
+    border-color: #606c38;
+}
+
+.blog-container {
+    display: flex;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+    gap: 60px;
+}
+
+.blog-main-content {
+    flex: 2.5;
+}
+
+.blog-sidebar {
+    flex: 1;
+}
+
+.post-category {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #606c38;
+    font-weight: 700;
+}
+
+.post h1 {
+    font-family: "Georgia", serif;
+    font-size: 36px;
+    line-height: 1.3;
+    color: #1a1a1a;
+    margin: 10px 0 20px 0;
+    font-weight: 400;
+}
+
+.post-meta {
+    font-size: 14px;
+    color: #7f8c8d;
+    margin-bottom: 35px;
+}
+
+.meta-dot {
+    margin: 0 8px;
+}
+
+.lead-paragraph {
+    font-family: "Georgia", serif;
+    font-size: 20px;
+    color: #3e4a45;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.post-hero-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 10px 0 35px 0;
+}
+
+.post h2 {
+    font-family: "Georgia", serif;
+    font-size: 24px;
+    color: #2c3e50;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.post p {
+    font-size: 17px;
+    margin-bottom: 25px;
+    color: #2c3531;
+}
+
+.author-card {
+    background-color: #f7f4eb;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #eae5d8;
+    margin-bottom: 40px;
+}
+
+.author-card h3, .sidebar-section h3 {
+    font-family: "Georgia", serif;
+    font-size: 18px;
+    color: #1a1a1a;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.author-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555555;
+    margin: 0;
+}
+
+.sidebar-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-section li {
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.sidebar-section a {
+    color: #444444;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+.sidebar-section a:hover {
+    color: #606c38;
+}
+
+@media screen and (max-width: 820px) {
+    .blog-header {
+        padding: 40px 20px 25px 20px;
+    }
+    
+    .blog-title a {
+        font-size: 32px;
+    }
+    
+    .blog-nav {
+        gap: 20px;
+    }
+
+    .blog-container {
+        flex-direction: column;
+        margin: 30px auto;
+        gap: 40px;
+    }
+
+    .post h1 {
+        font-size: 28px;
+    }
+}
